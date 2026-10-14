@@ -22,6 +22,7 @@ Currently an **AI Engineer Intern at Durbeen Fintech**, where I ship production 
 - Self-hosted n8n workflow in Docker that scrapes and parses news sources on a schedule, extracting headlines into a structured feed the social media team uses daily for visuals and post drafts
 - CI gate on GitHub Actions running 18 automated tests plus type checking, which caught a missing production dependency before it shipped
 - Python scraping pipeline for real-time financial data extraction across multiple sources
+- An automated pptx generator tool
 
 ---
 
