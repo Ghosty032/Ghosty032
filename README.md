@@ -3,13 +3,13 @@
 I build end to end solutions for my company leveraging AI from model to deployment.
 B.Tech in Electronics and Communication with an AI minor, MAIT (2026).
 
-Currently an **Forward Deployed Engineer at Durbeen Fintech**, where I ship production financial tooling.
+Currently working as a **Forward Deployed Engineer at Durbeen Fintech**, where I ship production financial tooling.
 
 ---
 
 ### What I'm working on
 
-**[Durbeen Fintech](ADD_LIVE_URL_HERE)** | AI Engineer Intern | March 2026 to present
+**[Durbeen Fintech](https://durbeen-calculator.vercel.app/)** | Forward Deployed Engineer | March 2026 to present
 
 *Financial planning platform* &nbsp;`Next.js 16` `React 19` `FastAPI` `SQLAlchemy` `Postgres` `TypeScript`
 
