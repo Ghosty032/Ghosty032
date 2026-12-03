@@ -3,7 +3,7 @@
 I build end to end solutions for my company leveraging AI from model to deployment.
 B.Tech in Electronics and Communication with an AI minor, MAIT (2026).
 
-Currently an **AI Engineer Intern at Durbeen Fintech**, where I ship production financial tooling.
+Currently an **Forward Deployed Engineer at Durbeen Fintech**, where I ship production financial tooling.
 
 ---
 
