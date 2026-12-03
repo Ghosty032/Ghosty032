@@ -1,9 +1,9 @@
 # Hey, I'm Sanskaar 👋
 
-I build end to end solutions for my company leveraging AI from model to deployment.
+I turn manual business workflows into production AI and automation systems, from discovery to deployment.
 B.Tech in Electronics and Communication with an AI minor, MAIT (2026).
 
-Currently working as a **Forward Deployed Engineer at Durbeen Fintech**, where I ship production financial tooling.
+Currently a **Forward Deployed Engineer at Durbeen Fintech**, where I work with internal teams to build and ship the tools they use every day.
 
 ---
 
@@ -11,18 +11,17 @@ Currently working as a **Forward Deployed Engineer at Durbeen Fintech**, where I
 
 **[Durbeen Fintech](https://durbeen-calculator.vercel.app/)** | Forward Deployed Engineer | March 2026 to present
 
+*Automation and integrations* &nbsp;`n8n` `RPA` `Headless Chromium` `Telegram Bot API` `WhatsApp API` `Docker Compose`
+
+- **RPA factsheet pipeline:** auto-downloads monthly factsheets from 34 AMC websites using URL probing, hidden APIs and headless Chromium (Browserless), then splits them into per-fund PDFs across 12 sectors. Runs as a 4-service Docker Compose stack and streamlined fund research for the business development and analyst teams
+- **News automation pipeline:** polls 3 news sources every 30 minutes, classifies headlines into 6 sectors with a database-driven rule engine, and delivers twice-daily PDF digests and 5 LLM-drafted X posts (Groq) via Telegram and WhatsApp, streamlining updates for the client relationship managers and social media team
+- **PPTX generator:** automated presentation generation for internal reporting
+
 *Financial planning platform* &nbsp;`Next.js 16` `React 19` `FastAPI` `SQLAlchemy` `Postgres` `TypeScript`
 
-- Designed and shipped the platform end to end, including 5 interactive financial calculators, used company-wide and deployed on Vercel and Railway
+- Shipped a full-stack platform with 5 interactive financial calculators used company-wide, deployed on Vercel and Railway behind a GitHub Actions CI gate (18 tests) that caught a missing production dependency before it shipped
 - Ported the authoritative Python calculation engine to client-side TypeScript and validated both against shared test vectors, so on-screen figures provably match the backend
-- 5-stage LLM pipeline turning an uploaded portfolio into a narrated report, orchestrating 2 NVIDIA NIM models with token-streamed NDJSON/SSE to the browser
-
-*Internal tooling and automation* &nbsp;`n8n` `Docker` `GitHub Actions` `Python`
-
-- Self-hosted n8n workflow in Docker that scrapes and parses news sources on a schedule, extracting headlines into a structured feed the social media team uses daily for visuals and post drafts
-- CI gate on GitHub Actions running 18 automated tests plus type checking, which caught a missing production dependency before it shipped
-- Python scraping pipeline for real-time financial data extraction across multiple sources
-- An automated pptx generator tool
+- 5-stage LLM pipeline that turns an uploaded portfolio into a narrated report, orchestrating 2 NVIDIA NIM models (70B text, 12B vision) with token-streamed NDJSON/SSE
 
 ---
 
@@ -34,42 +33,43 @@ Multi-format AI knowledge base and learning roadmap generator
 
 - Ingests 7 file types (PDF, DOCX, PPTX, VTT, Markdown, YouTube, web articles) plus Google Drive OAuth import
 - RAG over heterogeneous academic material using pgvector, matching concepts across documents that use different terminology
-- Multimodal agent interprets diagram-only slides, turning visuals into knowledge graph nodes
+- Interprets diagram-only slides and turns visuals into knowledge graph nodes
 - Auto-generates prerequisite learning roadmaps with NetworkX, pointing to exact pages, slides and timestamps
 
 ### 🛍️ [FashAr-V2](https://github.com/Ghosty032/FashAr-V2)
 AI styling and outfit recommendation platform
 `Next.js` `FastAPI` `LangGraph` `NVIDIA NIM` `Pinecone` `RAG`
 
-- Multimodal vision pipeline using Qwen2.5-VL-72B to extract clothing metadata from images, sub-10-second analysis
+- Vision pipeline using Qwen2.5-VL-72B to extract clothing metadata from images in under 10 seconds, 30% faster than V1
 - RAG over a live fashion catalog via Pinecone for shoppable, context-aware recommendations
-- 40% reduction in API payload size via automated base64 compression without losing visual fidelity
-- Multi-stage LangGraph workflow enforcing strict state transitions, eliminating LLM drift
+- 40% smaller API payloads through client-side compression without losing visual detail
+- LangGraph state machine where each node has one scoped task, keeping LLM output on track
 
 ### 🧠 [Retinal OCT Classifier](https://github.com/Ghosty032/retinal-oct)
 Deep learning model for early retinal disease detection
 `Python` `CNN` `TensorFlow` `Flask` `Tailwind CSS`
 
 - 92% accuracy on CNV, DME and DRUSEN classification from OCT scans
-- Handled class imbalance with SMOTE and custom loss functions, with meaningful F1 gains on minority classes
-- Clinical dashboard with secure file upload, replacing a Streamlit prototype for better workflow fit
+- Handled class imbalance with SMOTE and custom loss functions, improving F1 on minority classes
+- Clinical dashboard with secure file upload, replacing a Streamlit prototype
 
 ---
 
 ### Stack
 
 **Languages:** Python · TypeScript · JavaScript · Java · SQL
-**AI/ML:** RAG pipelines · LangGraph · NVIDIA NIM · Transformers · CNNs · TensorFlow · Scikit-learn
-**Backend:** FastAPI · Flask · SQLAlchemy · Postgres
+**Automation & Integrations:** n8n · RPA · Headless Chromium (Browserless) · REST APIs · Webhooks · Telegram Bot API · WhatsApp API
+**AI/ML:** RAG pipelines · LangGraph · NVIDIA NIM · Groq · Transformers · CNNs · TensorFlow · Scikit-learn
+**Backend:** FastAPI · Flask · SQLAlchemy · PostgreSQL
 **Frontend:** Next.js · React · Tailwind CSS
-**Data:** Supabase · pgvector · Pinecone · PostgreSQL · Pandas · NumPy · NetworkX
-**Infra & Tools:** Docker · GitHub Actions · n8n · Vercel · Railway · Git · Jupyter · VS Code
+**Data:** Supabase · pgvector · Pinecone · Pandas · NumPy · NetworkX
+**Infra & Tools:** Docker · Docker Compose · GitHub Actions · Vercel · Railway · Tailscale · Git
 
 ---
 
 ### Connect
 
-Open to software engineering roles. Happy to talk about what I'm building or what you're working on.
+Open to Forward Deployed Engineer, AI Automation and AI Engineer roles. Happy to talk about what I'm building or what you're working on.
 
 - 📧 tsanskaar@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/sanskaar-thukral-128118253/)
