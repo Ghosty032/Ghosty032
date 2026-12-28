@@ -70,5 +70,5 @@ Open to Forward Deployed Engineer, AI Automation and AI Engineer roles. Happy to
 
 - 📧 tsanskaar@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/sanskaar-thukral-128118253/)
-- [Portfolio](https://portfolio-website-wheat-delta.vercel.app/)
+- [Portfolio](https://sanskaar-thukral-portfolio-website.vercel.app/)
 - [LeetCode](https://leetcode.com/u/tsanskaar/)
