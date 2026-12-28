@@ -67,6 +67,25 @@ Deep learning model for early retinal disease detection
 
 ---
 
+### Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ghosty032&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghosty032&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ghosty032&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/LEETCODE_USERNAME/">
+    <img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
+  </a>
+</p>
+
+---
+
 ### Connect
 
 Open to Forward Deployed Engineer, AI Automation and AI Engineer roles. Happy to talk about what I'm building or what you're working on.
@@ -74,3 +93,4 @@ Open to Forward Deployed Engineer, AI Automation and AI Engineer roles. Happy to
 - 📧 tsanskaar@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/sanskaar-thukral-128118253/)
 - [Portfolio](https://portfolio-website-wheat-delta.vercel.app/)
+- [LeetCode](https://leetcode.com/u/LEETCODE_USERNAME/)
