@@ -57,7 +57,7 @@ Currently a **Forward Deployed Engineer at Durbeen Fintech**, where I work with 
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/LEETCODE_USERNAME/">
+  <a href="https://leetcode.com/u/tsanskaar/">
     <img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
