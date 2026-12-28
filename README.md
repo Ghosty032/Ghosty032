@@ -58,7 +58,7 @@ Currently a **Forward Deployed Engineer at Durbeen Fintech**, where I work with 
 
 <p align="center">
   <a href="https://leetcode.com/u/tsanskaar/">
-    <img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/tsanskaar?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
 
@@ -71,4 +71,4 @@ Open to Forward Deployed Engineer, AI Automation and AI Engineer roles. Happy to
 - 📧 tsanskaar@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/sanskaar-thukral-128118253/)
 - [Portfolio](https://portfolio-website-wheat-delta.vercel.app/)
-- [LeetCode](https://leetcode.com/u/LEETCODE_USERNAME/)
+- [LeetCode](https://leetcode.com/u/tsanskaar/)
