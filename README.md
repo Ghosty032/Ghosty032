@@ -27,31 +27,9 @@ Currently a **Forward Deployed Engineer at Durbeen Fintech**, where I work with 
 
 ### Projects
 
-### 📚 [VaultFlow.ai](https://github.com/Ghosty032/Vaultflow-ai)
-Multi-format AI knowledge base and learning roadmap generator
-`Next.js` `FastAPI` `Supabase` `pgvector` `NVIDIA NIM` `NetworkX`
-
-- Ingests 7 file types (PDF, DOCX, PPTX, VTT, Markdown, YouTube, web articles) plus Google Drive OAuth import
-- RAG over heterogeneous academic material using pgvector, matching concepts across documents that use different terminology
-- Interprets diagram-only slides and turns visuals into knowledge graph nodes
-- Auto-generates prerequisite learning roadmaps with NetworkX, pointing to exact pages, slides and timestamps
-
-### 🛍️ [FashAr-V2](https://github.com/Ghosty032/FashAr-V2)
-AI styling and outfit recommendation platform
-`Next.js` `FastAPI` `LangGraph` `NVIDIA NIM` `Pinecone` `RAG`
-
-- Vision pipeline using Qwen2.5-VL-72B to extract clothing metadata from images in under 10 seconds, 30% faster than V1
-- RAG over a live fashion catalog via Pinecone for shoppable, context-aware recommendations
-- 40% smaller API payloads through client-side compression without losing visual detail
-- LangGraph state machine where each node has one scoped task, keeping LLM output on track
-
-### 🧠 [Retinal OCT Classifier](https://github.com/Ghosty032/retinal-oct)
-Deep learning model for early retinal disease detection
-`Python` `CNN` `TensorFlow` `Flask` `Tailwind CSS`
-
-- 92% accuracy on CNV, DME and DRUSEN classification from OCT scans
-- Handled class imbalance with SMOTE and custom loss functions, improving F1 on minority classes
-- Clinical dashboard with secure file upload, replacing a Streamlit prototype
+- 📚 [VaultFlow.ai](https://github.com/Ghosty032/Vaultflow-ai): multi-format AI knowledge base and learning roadmap generator
+- 🛍️ [FashAr-V2](https://github.com/Ghosty032/FashAr-V2): AI styling and outfit recommendation platform
+- 🧠 [Retinal OCT Classifier](https://github.com/Ghosty032/retinal-oct): deep learning model for early retinal disease detection
 
 ---
 
