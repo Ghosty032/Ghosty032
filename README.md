@@ -35,21 +35,21 @@ Currently a **Forward Deployed Engineer at Durbeen Fintech**, where I work with 
 
 ### Stack
 
-**Languages:** Python · TypeScript · JavaScript · Java · SQL
-**Automation & Integrations:** n8n · RPA · Headless Chromium (Browserless) · REST APIs · Webhooks · Telegram Bot API · WhatsApp API
-**AI/ML:** RAG pipelines · LangGraph · NVIDIA NIM · Groq · Transformers · CNNs · TensorFlow · Scikit-learn
-**Backend:** FastAPI · Flask · SQLAlchemy · PostgreSQL
-**Frontend:** Next.js · React · Tailwind CSS
-**Data:** Supabase · pgvector · Pinecone · Pandas · NumPy · NetworkX
-**Infra & Tools:** Docker · Docker Compose · GitHub Actions · Vercel · Railway · Tailscale · Git
+- **Languages:** Python · TypeScript · JavaScript · Java · SQL
+- **Automation & Integrations:** n8n · RPA · Headless Chromium (Browserless) · REST APIs · Webhooks · Telegram Bot API · WhatsApp API
+- **AI/ML:** RAG pipelines · LangGraph · NVIDIA NIM · Groq · Transformers · CNNs · TensorFlow · Scikit-learn
+- **Backend:** FastAPI · Flask · SQLAlchemy · PostgreSQL
+- **Frontend:** Next.js · React · Tailwind CSS
+- **Data:** Supabase · pgvector · Pinecone · Pandas · NumPy · NetworkX
+- **Infra & Tools:** Docker · Docker Compose · GitHub Actions · Vercel · Railway · Tailscale · Git
 
 ---
 
 ### Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ghosty032&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghosty032&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ghosty032&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ghosty032&theme=tokyonight" alt="Top languages" />
 </p>
 
 <p align="center">
